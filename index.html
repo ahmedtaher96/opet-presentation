@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OPET 2026 | Integrated Reality</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Particle Background -->
+    <canvas id="particles"></canvas>
+
+    <!-- Grid Overlay -->
+    <div class="grid-overlay"></div>
+
+    <!-- Scroll Progress -->
+    <div id="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <nav id="main-nav">
+        <div class="nav-logo">
+            <img src="opet-logo-icon.jpg" alt="OPET" class="logo-img">
+            <span>OPET</span>
+        </div>
+        <div class="nav-links">
+            <a href="#section-opet" class="nav-link active" data-section="0">OPET</a>
+            <a href="#section-plan" class="nav-link" data-section="1">2026 PLAN</a>
+            <a href="#section-markets" class="nav-link" data-section="2">MARKETS</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- SECTION 1: OPET -->
+        <section id="section-opet" class="full-section">
+            <div class="section-intro">
+                <span class="tag animate-on-scroll">SECTION 01</span>
+                <h1 class="animate-on-scroll">Business <span class="neon-text">Structure</span></h1>
+                <p class="lead animate-on-scroll">A creative technology powerhouse merging physical and digital worlds.
+                </p>
+            </div>
+
+            <div class="overview-card glass animate-on-scroll">
+                <h2>Company Overview</h2>
+                <p><strong>OPET Studios</strong> is dedicated to transforming imagination into reality through design,
+                    innovation, and interactive experiences. We are not just service providers but <em
+                        class="neon-text">partners in innovation</em>.</p>
+                <div class="mission-block">
+                    <div class="mission-item">
+                        <span class="label">MISSION</span>
+                        <p>To communicate vision, engage audiences, and embrace digital transformation with confidence.
+                        </p>
+                    </div>
+                    <div class="mission-item">
+                        <span class="label">PHILOSOPHY</span>
+                        <p>Seamlessly blending art, storytelling, and advanced technology.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="pillars-title animate-on-scroll">The Three <span class="neon-text">Pillars</span></h2>
+            <p class="pillars-subtitle animate-on-scroll">Design (Vision) → Simulate (Touch) → Interact (Dive)</p>
+
+            <div class="pillars-container">
+                <!-- Pillar 1: Vision -->
+                <div class="pillar-card glass animate-on-scroll" data-pillar="vision">
+                    <div class="pillar-header">
+                        <div class="pillar-icon">
+                            <!-- Eye Outline Icon -->
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                                <circle cx="12" cy="12" r="3" />
+                            </svg>
+                        </div>
+                        <h3>OPET Vision</h3>
+                        <span class="pillar-tag">The Creative Heart</span>
+                    </div>
+                    <p class="pillar-role">Shapes narratives, guides aesthetics, and ensures ideas are presented with
+                        maximum impact.</p>
+                    <div class="pillar-services">
+                        <h4>Core Services</h4>
+                        <ul>
+                            <li><strong>Creative Direction:</strong> Branding & storytelling</li>
+                            <li><strong>Visuals:</strong> Photo-realistic renderings</li>
+                            <li><strong>Campaigns:</strong> Presentation-ready content</li>
+                        </ul>
+                    </div>
+                    <div class="pillar-goal">
+                        <span class="goal-label">GOAL</span>
+                        <p>Win trust, approvals, and audiences through cinematic quality.</p>
+                    </div>
+                    <div class="pillar-asset">
+                        <span class="asset-badge">▶ SHOWREEL</span>
+                        <p>Curated compilation of cinematic work</p>
+                    </div>
+                </div>
+
+                <!-- Pillar 2: Touch -->
+                <div class="pillar-card glass animate-on-scroll" data-pillar="touch">
+                    <div class="pillar-header">
+                        <div class="pillar-icon">
+                            <!-- Touch/Hand Outline Icon -->
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v0" />
+                                <path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2" />
+                                <path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8" />
+                                <path
+                                    d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" />
+                            </svg>
+                        </div>
+                        <h3>OPET Touch</h3>
+                        <span class="pillar-tag">The Tech Core</span>
+                    </div>
+                    <p class="pillar-role">Where technology meets precision. Building intelligent systems that mirror
+                        reality.</p>
+                    <div class="pillar-services">
+                        <h4>Core Services</h4>
+                        <ul>
+                            <li><strong>Digital Twins:</strong> Real-world simulation</li>
+                            <li><strong>Smart Integration:</strong> Data, Analytics, IoT</li>
+                            <li><strong>Simulation:</strong> Predictive modeling</li>
+                            <li><strong>Environments:</strong> Immersive 3D</li>
+                        </ul>
+                    </div>
+                    <div class="demo-projects">
+                        <h4>Demo Projects</h4>
+                        <div class="demo-item">
+                            <svg class="demo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <rect x="3" y="3" width="18" height="18" rx="2" />
+                                <path d="M3 9h18" />
+                                <path d="M9 21V9" />
+                            </svg>
+                            <div>
+                                <span>Redhills</span>
+                                <p>Real Estate Tech Demo</p>
+                            </div>
+                        </div>
+                        <div class="demo-item">
+                            <svg class="demo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7-7H4a2 2 0 0 0-2 2v17z" />
+                                <path d="M12 1v8h8" />
+                            </svg>
+                            <div>
+                                <span>Factories Complex</span>
+                                <p>Industrial Digital Twin</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pillar-asset">
+                        <span class="asset-badge">▶ SHOWREEL</span>
+                        <p>Data integration & simulation showcase</p>
+                    </div>
+                </div>
+
+                <!-- Pillar 3: Dive -->
+                <div class="pillar-card glass animate-on-scroll" data-pillar="dive">
+                    <div class="pillar-header">
+                        <div class="pillar-icon">
+                            <!-- VR/Headset Outline Icon -->
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path
+                                    d="M2 8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-4l-2 2-2-2H4a2 2 0 0 1-2-2V8z" />
+                                <circle cx="8" cy="12" r="2" />
+                                <circle cx="16" cy="12" r="2" />
+                            </svg>
+                        </div>
+                        <h3>OPET Dive</h3>
+                        <span class="pillar-tag">The Experience Layer</span>
+                    </div>
+                    <p class="pillar-role">Creating memorable experiences that connect people with brands and spaces.
+                    </p>
+                    <div class="pillar-services">
+                        <h4>Core Services</h4>
+                        <ul>
+                            <li><strong>XR Solutions:</strong> AR & VR applications</li>
+                            <li><strong>Installations:</strong> Gamified platforms</li>
+                            <li><strong>WebAR:</strong> Accessible immersive storytelling</li>
+                        </ul>
+                    </div>
+                    <div class="pillar-goal">
+                        <span class="goal-label">GOAL</span>
+                        <p>Emotional engagement that is intuitive, dynamic, and impactful.</p>
+                    </div>
+                    <div class="pillar-asset">
+                        <span class="asset-badge">▶ SHOWREEL</span>
+                        <p>Best-in-class VR/AR experiences</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: 2026 BUSINESS PLAN -->
+        <section id="section-plan" class="full-section">
+            <div class="section-intro">
+                <span class="tag animate-on-scroll">SECTION 02</span>
+                <h1 class="animate-on-scroll">Business Plan <span class="neon-text">2026</span></h1>
+                <p class="lead animate-on-scroll">"The Year of Integrated Reality"</p>
+            </div>
+
+            <div class="overview-card glass animate-on-scroll">
+                <h2>Strategic Focus</h2>
+                <p>Transition from a "Visualization Studio" to a full-stack <strong class="neon-text">"Creative
+                        Technology Partner"</strong> by leveraging the synergy between Vision, Touch, and Dive.</p>
+                <div class="focus-statement">
+                    <span>THE GOAL:</span> Sell <em>ecosystems</em>, not just renders.
+                </div>
+            </div>
+
+            <h2 class="timeline-title animate-on-scroll">2026 Action <span class="neon-text">Plan</span></h2>
+
+            <div class="timeline">
+                <!-- Phase 1 -->
+                <div class="timeline-item animate-on-scroll" data-phase="1">
+                    <div class="timeline-marker"><span>Q1</span></div>
+                    <div class="timeline-content glass">
+                        <h3>Phase 1: Brand Integration</h3>
+                        <p class="phase-objective"><strong>Objective:</strong> Solidify the "Vision-Touch-Dive"
+                            narrative.</p>
+                        <ul class="phase-actions">
+                            <li><strong>Package "The Trilogy":</strong> Sales kits bundling Vision, Touch, Dive.</li>
+                            <li><strong>Tech Stack Unification:</strong> Seamless asset optimization across pillars.
+                            </li>
+                            <li><strong>R&D:</strong> "Smart Integration" protocol for IoT data ingestion.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Phase 2 -->
+                <div class="timeline-item animate-on-scroll" data-phase="2">
+                    <div class="timeline-marker"><span>Q2</span></div>
+                    <div class="timeline-content glass">
+                        <h3>Phase 2: Market Penetration</h3>
+                        <p class="phase-objective"><strong>Objective:</strong> Demonstrate "Functional Utility"
+                            alongside "Visual Beauty".</p>
+                        <ul class="phase-actions">
+                            <li><strong>Target Architects:</strong> Vision for competitions, Touch for development.</li>
+                            <li><strong>Target Developers:</strong> Dive gamified platforms for pre-sales.</li>
+                            <li><strong>Case Study:</strong> Flagship "Predictive Model" demo.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Phase 3 -->
+                <div class="timeline-item animate-on-scroll" data-phase="3">
+                    <div class="timeline-marker"><span>Q3-Q4</span></div>
+                    <div class="timeline-content glass">
+                        <h3>Phase 3: Global Expansion</h3>
+                        <p class="phase-objective"><strong>Objective:</strong> Export the OPET model to key
+                            international hubs.</p>
+                        <ul class="phase-actions">
+                            <li><strong>Regional Pilots:</strong> Digital Twin in Korea, Luxury Launch in Dubai.</li>
+                            <li><strong>Partnerships:</strong> Hardware vendors (VR/IoT) for Dive & Touch.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: POTENTIAL MARKETS -->
+        <section id="section-markets" class="full-section">
+            <div class="section-intro">
+                <span class="tag animate-on-scroll">SECTION 03</span>
+                <h1 class="animate-on-scroll">Potential <span class="neon-text">Markets</span></h1>
+                <p class="lead animate-on-scroll">Strategic international expansion analysis.</p>
+            </div>
+
+            <div class="markets-grid">
+                <!-- Market A: Korea -->
+                <div class="market-card glass animate-on-scroll" data-market="korea">
+                    <div class="market-header">
+                        <span class="market-flag">🇰🇷</span>
+                        <h3>South Korea</h3>
+                        <span class="market-city">Seoul</span>
+                    </div>
+                    <div class="market-focus">
+                        <span class="focus-label">Focus Pillar:</span>
+                        <span class="focus-pillars">OPET Touch & Dive</span>
+                    </div>
+                    <div class="market-fit">
+                        <h4>Market Fit</h4>
+                        <ul>
+                            <li><strong>Smart Cities:</strong> Global leader (Songdo). Digital Twins/IoT align
+                                perfectly.</li>
+                            <li><strong>Gaming Culture:</strong> High acceptance of gamified VR/AR interactions.</li>
+                        </ul>
+                    </div>
+                    <div class="market-target">
+                        <span class="target-label">Target Sector:</span>
+                        <p>Urban regeneration & Tech-Retail (WebAR Pop-ups).</p>
+                    </div>
+                </div>
+
+                <!-- Market B: UAE -->
+                <div class="market-card glass animate-on-scroll" data-market="uae">
+                    <div class="market-header">
+                        <span class="market-flag">🇦🇪</span>
+                        <h3>UAE</h3>
+                        <span class="market-city">Dubai / Abu Dhabi</span>
+                    </div>
+                    <div class="market-focus">
+                        <span class="focus-label">Focus Pillar:</span>
+                        <span class="focus-pillars">OPET Vision & Dive</span>
+                    </div>
+                    <div class="market-fit">
+                        <h4>Market Fit</h4>
+                        <ul>
+                            <li><strong>Hyper-Luxury Real Estate:</strong> "Off-Plan" market sells a dream.</li>
+                            <li><strong>Tourism & Experience:</strong> Museum interactives, VR tours, AR guides.</li>
+                        </ul>
+                    </div>
+                    <div class="market-target">
+                        <span class="target-label">Target Sector:</span>
+                        <p>Master Developers (Emaar/Aldar) & Government Tourism.</p>
+                    </div>
+                </div>
+
+                <!-- Market C: Canada -->
+                <div class="market-card glass animate-on-scroll" data-market="canada">
+                    <div class="market-header">
+                        <span class="market-flag">🇨🇦</span>
+                        <h3>Canada</h3>
+                        <span class="market-city">Toronto / Vancouver</span>
+                    </div>
+                    <div class="market-focus">
+                        <span class="focus-label">Focus Pillar:</span>
+                        <span class="focus-pillars">OPET Vision & Touch</span>
+                    </div>
+                    <div class="market-fit">
+                        <h4>Market Fit</h4>
+                        <ul>
+                            <li><strong>High-Density Housing:</strong> Condo market needs "Pre-Construction" tools.</li>
+                            <li><strong>Urban Planning:</strong> Simulations de-risk zoning approvals.</li>
+                        </ul>
+                    </div>
+                    <div class="market-target">
+                        <span class="target-label">Target Sector:</span>
+                        <p>Condo Developers & Municipal Planning Boards.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <img src="opet-logo-full.png" alt="OPET Studios" class="footer-logo">
+        <p>OPET Studios © 2026 | <span class="neon-text">Integrated Reality</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
