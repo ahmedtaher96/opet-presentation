@@ -88,7 +88,7 @@ document.addEventListener('DOMContentLoaded', () => {
         draw() {
             ctx.beginPath();
             ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
-            ctx.fillStyle = 'rgba(96, 165, 250, 0.6)'; // blue-glow
+            ctx.fillStyle = 'rgba(255, 64, 100, 0.6)'; // blue-glow
             ctx.fill();
         }
     }
@@ -111,7 +111,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     ctx.beginPath();
                     ctx.moveTo(particles[i].x, particles[i].y);
                     ctx.lineTo(particles[j].x, particles[j].y);
-                    ctx.strokeStyle = `rgba(59, 130, 246, ${1 - distance / CONNECTION_DISTANCE})`;
+                    ctx.strokeStyle = `rgba(255, 0, 64, ${1 - distance / CONNECTION_DISTANCE})`;
                     ctx.lineWidth = 0.5;
                     ctx.stroke();
                 }
